@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.env
+.git
+.gitignore
+README.md
+Dockerfile
+.dockerignore
+*.sqlite3
+*.sqlite3-journal
+node_modules/
+.DS_Store

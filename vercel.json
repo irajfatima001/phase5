@@ -1,0 +1,13 @@
+{
+  
+  "outputDirectory": ".next",
+  
+ 
+  "framework": "nextjs",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/"
+    }
+  ]
+}

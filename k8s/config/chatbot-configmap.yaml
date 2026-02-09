@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: chatbot-config
+  namespace: todo-app
+data:
+  BACKEND_SERVICE_URL: "http://backend-service:8000"
+  MCP_SERVER_URL: "http://mcp-server-service:8001"

@@ -1,0 +1,41 @@
+# Helm-specific ignores
+*.secret.yaml
+secrets/
+templates/_helpers.tpl
+templates/NOTES.txt
+charts/
+Chart.lock
+cr-index/
+.cr-testing/
+.cr-release-info
+
+# Generated Kubernetes manifests
+manifests/
+*.yaml
+*.yml
+
+# Environment-specific values
+values-dev.yaml
+values-staging.yaml
+values-prod.yaml
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+*.out
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

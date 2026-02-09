@@ -1,0 +1,13 @@
+Thank you for installing {{ .Chart.Name }}.
+
+Your release is named {{ .Release.Name }}.
+
+To learn more about the release, try:
+
+  $ helm status {{ .Release.Name }}
+  $ helm get all {{ .Release.Name }}
+
+The Todo application has been deployed with:
+- Frontend accessible via NodePort
+- Backend, MCP server, and Chatbot accessible internally
+- Secrets for database, authentication, and Cohere API

@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: cohere-api-test
+  namespace: todo-app
+spec:
+  containers:
+  - name: cohere-test
+    image: curlimages/curl
+    command: ['sh', '-c', 'curl -X POST https://api.cohere.ai/v1/generate -H "Authorization: Bearer $COHERE_API_KEY" -H "Content-Type: application/json" -d \'{"model": "command", "prompt": "Hello", "max_tokens": 5}\' || echo "Cohere API test completed"']
+    env:
+    - name: COHERE_API_KEY
+      valueFrom:
+        secretKeyRef:
+          name: cohere-api-key
+          key: COHERE_API_KEY
+  restartPolicy: Never

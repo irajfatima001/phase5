@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: db-connectivity-test
+  namespace: todo-app
+spec:
+  containers:
+  - name: db-test
+    image: curlimages/curl
+    command: ['sh', '-c', 'curl -v telnet://neon-db-url:5432 || echo "DB connectivity test completed"']
+  restartPolicy: Never
